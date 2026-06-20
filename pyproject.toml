@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project]
+name = "imagen"
+version = "0.1.0"
+description = "Personal terminal-first image editing app"
+requires-python = ">=3.10"
+dependencies = [
+    "Pillow==10.4.0",
+    "numpy>=1.26.4",
+    "textual==0.79.1",
+    "pilgram2>=2.0.10",
+]
+
+[project.scripts]
+imagen = "imagen.gui:main"
+imagen-tui = "imagen.app:main"
+imagen-canvas = "imagen.canvas:main"
